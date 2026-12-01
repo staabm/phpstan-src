@@ -1,0 +1,32 @@
+tests/PHPStan/Reflection/Constant/data/deprecated-constant.php
+  s_8916d1eea31c70::t_0f89574e17e176 16-22,28-35
+  s_8916d1eea31c70::t_abbf169c9254dc 23-27
+src/Reflection/BetterReflection/BetterReflectionProvider.php
+  s_8916d1eea31c70::t_0f89574e17e176 502,514
+tests/PHPStan/Reflection/Constant/RuntimeConstantReflectionTest.php
+  s_8916d1eea31c70::t_3de17f31ed1ea2 23,26-27
+  s_8916d1eea31c70::t_abbf169c9254dc 34-39
+  s_8916d1eea31c70::t_cfe5a2ac96358e 22,24-25
+  s_8916d1eea31c70::t_0f89574e17e176 28-33,40-51
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a942b64ea9723775560f5fc4981b4a175a073e02",
+  "prompts": {},
+  "humans": {
+    "h_53f8f6db02589e": {
+      "author": "Markus Staab <markus.staab@redaxo.de>"
+    }
+  },
+  "sessions": {
+    "s_8916d1eea31c70": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "6e780d6a-b122-492d-9ee3-df00edfa7e8f",
+        "model": "unknown"
+      },
+      "human_author": "Markus Staab <markus.staab@redaxo.de>"
+    }
+  }
+}
