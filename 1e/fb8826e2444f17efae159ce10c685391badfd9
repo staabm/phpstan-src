@@ -1,0 +1,28 @@
+tests/PHPStan/Rules/Deprecations/FetchingDeprecatedConstRulePhp86Test.php
+  s_e7052b94669e21::t_15a181fc86a7eb 1-41
+tests/PHPStan/Rules/Deprecations/data/bug-15239.php
+  s_e7052b94669e21::t_15a181fc86a7eb 1-7
+tests/PHPStan/Rules/Deprecations/data/php-86.neon
+  s_e7052b94669e21::t_15a181fc86a7eb 1-2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1efb8826e2444f17efae159ce10c685391badfd9",
+  "prompts": {},
+  "humans": {
+    "h_53f8f6db02589e": {
+      "author": "Markus Staab <markus.staab@redaxo.de>"
+    }
+  },
+  "sessions": {
+    "s_e7052b94669e21": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "cd6c5b07-52be-4587-9960-9d420f882643",
+        "model": "unknown"
+      },
+      "human_author": "Markus Staab <markus.staab@redaxo.de>"
+    }
+  }
+}
