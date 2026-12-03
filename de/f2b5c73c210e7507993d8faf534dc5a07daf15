@@ -1,0 +1,14 @@
+composer.lock
+  h_53f8f6db02589e 199,203,207-208,249,257-258
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "def2b5c73c210e7507993d8faf534dc5a07daf15",
+  "prompts": {},
+  "humans": {
+    "h_53f8f6db02589e": {
+      "author": "Markus Staab <markus.staab@redaxo.de>"
+    }
+  }
+}
