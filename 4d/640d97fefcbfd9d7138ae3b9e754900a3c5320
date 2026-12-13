@@ -1,0 +1,14 @@
+src/Analyser/ResultCache/ResultCacheManager.php
+  h_53f8f6db02589e 1984
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "4d640d97fefcbfd9d7138ae3b9e754900a3c5320",
+  "prompts": {},
+  "humans": {
+    "h_53f8f6db02589e": {
+      "author": "Markus Staab <markus.staab@redaxo.de>"
+    }
+  }
+}
